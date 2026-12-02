@@ -1,0 +1,54 @@
+{
+    "Result_Stage_result_stage_maestro_outputs": {
+        "columns": {
+            "Details": {
+                "visible": true,
+                "width": 138
+            },
+            "Name": {
+                "visible": true,
+                "width": 138
+            },
+            "Plot": {
+                "visible": true,
+                "width": 138
+            },
+            "Plot Target": {
+                "visible": true,
+                "width": 138
+            },
+            "Save": {
+                "visible": true,
+                "width": 125
+            },
+            "Spec": {
+                "visible": true,
+                "width": 125
+            },
+            "Type": {
+                "visible": true,
+                "width": 138
+            }
+        },
+        "outputsMenu": {
+            "Formatting Properties": {
+                "visible": false
+            }
+        },
+        "outputsTestFilterMenu": null
+    },
+    "Result_Stage_result_stage_maestro_resultsCommonData": {
+        "resultsTestFilterItems": {
+            "Hide All Tests": {
+                "visible": false
+            },
+            "Result_Stage_result_stage_1": {
+                "visible": true
+            },
+            "Show All Tests": {
+                "visible": true
+            }
+        }
+    },
+    "Result_Stage_result_stage_maestro_resultsDetail": null
+}

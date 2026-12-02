@@ -1,0 +1,46 @@
+\# Program start time:     UTC 2026.12.02 06:42:26.601
+\# Local time: PST (UTC-08:00) 2026.12.01 22:42:26.601
+\o Program:		@(#)$CDS: Virtuoso Studio version IC25.1-64b 06/17/2025 18:21 (cpgbld31) $
+\o Hierarchy:		/tools/cadence/IC251/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC25.1-64b.38  (64-bit addresses)
+\# Command line:	/tools/cadence/IC251/tools.lnx86/dfII/bin/64bit/virtuoso -beanhost viterbi-scf02.vlab.usc.edu -beanport 11683 -beanbinlog  -beanLogFile /home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/amps_Service1.log -mpssession virtuoso2497185 -mpshost viterbi-scf02.vlab.usc.edu -davinciService DaVinciService_2497185_1796193740 -scopedPid 2497185 -axlSession fnxSession0 -axlServiceIdFlag 1 -uuid 60818a61-98ed-49c3-8808-a5e8d2a2f609 -heartbeat /dev/shm/swift-heartbeat.lA9i0KdNT2 -log /home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/Service1.log -adeBrokerAddress viterbi-scf02.vlab.usc.edu:40551 -noautostart -nographE -lscs 000175E1894CBE06FF0966E38F1FFC06BC4D6AE69E159963D22160E4905B952BCE2F6CBC9F1D9F67D0227DAAD040CF31C87766E3A12FFC06BC4D0DEC32D141C8D74200001E0F -interactive -offlineExprEval -upfrontMode -fenixMode explorer -heartbeatTimeout  -lingerTimeout 300 -pointlifetime -1
+\# Host name (type):	viterbi-scf02.vlab.usc.edu (x86_64)
+\# Operating system:	Red Hat Enterprise Linux 9.7 (Plow)
+\# Kernel:	Linux 5.14.0-611.55.1.el9_7.x86_64 #1 SMP PREEMPT_DYNAMIC Sat May 9 13:31:46 EDT 2026
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:8790 (1024x868)
+\# Available geometry:			TL(0:0) BR(1023:867)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12011000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        792 MB
+\# Available memory:	    396,891 MB
+\# System memory:	    777,589 MB
+\# Maximum memory size:	    776,982 MB
+\# Max mem available:	    397,077 MB
+\# Initial memory used:	        186 MB
+\#        process size:	      1,616 MB
+\# Thread usage limits (effective/default):	maxthreads 3093711/3093711 maxload 92.00/92.00
+\# Qt version:		5.15.9
+\# Window Manager:	other
+\# User Name:		tobinlee
+\o Working Directory:	viterbi-scf02.vlab.usc.edu:/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final
+\# Process Id:		2612303
+\o 
+\o COPYRIGHT (C) 1992-2025  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2025  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.

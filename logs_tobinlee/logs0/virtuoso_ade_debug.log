@@ -1,0 +1,10 @@
+[ADE GUI: 2497185]
+[2026-12-01 22:42:22.764 -0800] [PROCESS] [cadence.virtuoso.ade.gui] - /home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/.tmp_tobinlee/.cmddir0/swiftLoggingService0 is starting {"logfile": "/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/LoggingService0.log"}
+[2026-12-01 22:42:22.886 -0800] [PROCESS] [cadence.virtuoso.ade.gui] - /home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/.tmp_tobinlee/.cmddir0/swiftNetlistService1 is starting {"logfile": "/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/Service1.log"}
+[2026-12-01 22:42:22.887 -0800] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '0'
+ {"logfile": "/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/LoggingService0.log"}
+[2026-12-01 22:42:22.887 -0800] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '2611593' is starting up on host 'viterbi-scf02.vlab.usc.edu' {"logfile": "/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/LoggingService0.log"}
+[2026-12-01 22:42:26.273 -0800] [PROCESS] [cadence.virtuoso.ade.gui] - COLLECTION_JOB_ID = '1'
+ {"logfile": "/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/Service1.log"}
+[2026-12-01 22:42:26.273 -0800] [PROCESS] [cadence.virtuoso.ade.gui] - Netlist Service '2611650' is starting up on host 'viterbi-scf02.vlab.usc.edu' {"logfile": "/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/Service1.log"}
+[2026-12-01 22:42:33.902 -0800] [PROCESS] [cadence.virtuoso.ade.gui] - Logging Service '2611593' stopped with exit code '0' {"logfile": "/home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/LoggingService0.log"}

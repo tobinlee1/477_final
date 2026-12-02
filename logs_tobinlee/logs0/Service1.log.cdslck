@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      tobinlee
+HostName                       viterbi-scf02.vlab.usc.edu
+ProcessIdentifier              2612303
+ProcessCreationTime_UTC        1796193745
+ProcessCreationTime_Readable   Tue Dec  1 22:42:25 2026 PST
+AppIdentifier                  /tools/cadence/IC251/tools.lnx86/dfII/bin/64bit/virtuoso
+OSType                         lnx86
+ReasonForPlacingEditLock       Set lock by hiiLockFile
+FilePathUsedToEditLock         /home/tobinlee@vlab.usc.edu/work_gpdk045/477_final/logs_tobinlee/logs0/Service1.log
+TimeEditLocked                 Tue Dec  1 22:42:26 2026 PST
